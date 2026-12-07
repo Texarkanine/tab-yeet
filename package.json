@@ -18,9 +18,9 @@
     "ci": "npm run test:coverage && npm run lint:firefox && npm run build:ext"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^31.0.1",
     "vitest": "^5.0.2",
-    "web-ext": "^10.8.0"
+    "web-ext": "^10.9.0"
   }
 }
